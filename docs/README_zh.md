@@ -28,7 +28,7 @@
 
 ```bash
 # 1. 克隆项目并初始化子模块
-git clone <your-repo-url>
+git clone https://github.com/elapstjtl/scd4x-cpp.git
 cd SCD4x++
 git submodule update --init --recursive
 

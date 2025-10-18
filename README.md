@@ -28,7 +28,7 @@ Based on the official SCD4x C library: [embedded-i2c-scd4x](https://github.com/S
 
 ```bash
 # 1. Clone project and initialize submodules
-git clone <your-repo-url>
+git clone https://github.com/elapstjtl/scd4x-cpp.git
 cd SCD4x++
 git submodule update --init --recursive
 
