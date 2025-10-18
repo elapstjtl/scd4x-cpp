@@ -1,0 +1,9 @@
+[submodule "libs/embedded-i2c-scd4x"]
+	path = libs/embedded-i2c-scd4x
+	url = https://github.com/Sensirion/embedded-i2c-scd4x.git
+[submodule "libs/expected"]
+	path = libs/expected
+	url = https://github.com/TartanLlama/expected.git
+[submodule "libs/googletest"]
+	path = libs/googletest
+	url = https://github.com/google/googletest.git

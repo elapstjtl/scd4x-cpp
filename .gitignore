@@ -1,0 +1,11 @@
+src-refer/
+docs-refer/
+.vscode/
+build/
+build-rpi/
+sh/
+toolchains/
+.cache/
+compile_commands.json
+docs-my/
+.clangd
