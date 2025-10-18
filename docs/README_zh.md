@@ -151,8 +151,8 @@ class YourPlatformDelay : public Delay_Interface {
 
 ## 📞 支持
 
-- 🐛 **Bug报告**: [Issues](https://github.com/your-username/SCD4x++/issues)
-- 💡 **功能请求**: [Discussions](https://github.com/your-username/SCD4x++/discussions)
+- 🐛 **Bug报告**: [Issues](https://github.com/elapstjtl/scd4x-cpp/issues)
+- 💡 **功能请求**: [Discussions](https://github.com/elapstjtl/scd4x-cpp/discussions)
 - 📧 **联系**: [elapstjtl1@163.com](mailto:elapstjtl1@163.com)
 
 ---
